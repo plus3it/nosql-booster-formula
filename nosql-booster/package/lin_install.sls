@@ -71,7 +71,6 @@ Install NoSQL Booster:
     - options: --strip-components=1
     - require:
       - file: 'Ensure NoSQL Booster Install-root'
-    - skip_verify: True
     - source: '{{ nosql_booster.pkg.download_uri }}'
     {%- if nosql_booster.pkg.download_sig %}
     - source_hash: '{{ nosql_booster.pkg.download_sig }}'
