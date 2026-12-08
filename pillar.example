@@ -25,7 +25,7 @@ nosql-booster:
                       #   https://nosqlbooster.com/downloads
                       #
       download_sig:   # (OPTIONAL) A string defining a check-sum value used to
-                      # verify that the dowloaded file has not been tampered
+                      # verify that the downloaded file has not been tampered
                       # with. The vendor does not currently provide signature
                       # files. To generate one, execute:
                       #
